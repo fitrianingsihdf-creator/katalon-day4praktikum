@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_POST_CreateUser_DDT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>920db2fb-4c63-4155-9d85-9e2a3436f7fe</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>c1114e37-3803-4b53-a388-994e825f4c1e</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/DDT_UserData</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>c1114e37-3803-4b53-a388-994e825f4c1e</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>name</value>
+      <variableId>20fea9a8-9dea-4e82-941a-236b524ff063</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>c1114e37-3803-4b53-a388-994e825f4c1e</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>job</value>
+      <variableId>a6dfa8a8-de49-4d9f-a628-79cb4788cc7e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>20fea9a8-9dea-4e82-941a-236b524ff063</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>a6dfa8a8-de49-4d9f-a628-79cb4788cc7e</id>
+      <masked>false</masked>
+      <name>job</name>
+   </variable>
+</TestCaseEntity>

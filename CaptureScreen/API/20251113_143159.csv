@@ -1,0 +1,5 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Suite_API_Regression,,,,13/11/2025 14:32,13/11/2025 14:32,3.619s,PASSED
+,,,,,,,
+Test Cases/API/TC_CreateUser_DDT,,,,13/11/2025 14:32,13/11/2025 14:32,2.796s,PASSED
+"DATA BINDING - {""(Default) job"":"""",""(Default) name"":""""}",,,,,,,
